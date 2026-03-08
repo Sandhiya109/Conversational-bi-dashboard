@@ -1,0 +1,31 @@
+Month,Product,Region,Sales,Profit
+January,Laptop,South,120000,25000
+January,Mobile Phone,West,95000,18000
+January,Office Chair,North,40000,9000
+February,Laptop,East,110000,22000
+February,Tablet,South,75000,15000
+February,Printer,West,50000,12000
+March,Mobile Phone,North,105000,20000
+March,Sofa,East,85000,17000
+March,Monitor,South,65000,14000
+April,Laptop,West,130000,30000
+April,Office Chair,South,42000,10000
+April,T-Shirt,North,30000,8000
+May,Mobile Phone,East,115000,21000
+May,Tablet,West,78000,16000
+May,Jeans,South,45000,12000
+June,Laptop,North,125000,27000
+June,Sofa,West,90000,19000
+June,Printer,East,55000,13000
+July,Mobile Phone,South,118000,23000
+July,Monitor,North,68000,15000
+July,Office Chair,East,46000,11000
+August,Laptop,West,140000,32000
+August,Tablet,North,82000,17000
+August,T-Shirt,South,35000,9000
+September,Mobile Phone,East,120000,24000
+September,Sofa,South,92000,20000
+October,Laptop,North,135000,31000
+October,Monitor,West,70000,16000
+November,Tablet,East,85000,18000
+December,Mobile Phone,South,150000,35000
